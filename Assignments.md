@@ -1,4 +1,6 @@
 # **first assignment**
+***
+
 
 ```javascript 
 /*  The following array contains multiple data types.
