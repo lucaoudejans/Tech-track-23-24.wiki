@@ -1,4 +1,4 @@
-# [Table of contents 📝](https://github.com/lucaoudejans/Tech-track-23-24.wiki.git)
+# Table of contents 📝
 
-## [Assignments](https://github.com/lucaoudejans/Tech-track-23-24.wiki.git)
-* [🏁 Week 1](--)
+## Assignments
+* [🏁 Week 1](https://github.com/lucaoudejans/Tech-track-23-24.wiki.git)
