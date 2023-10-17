@@ -1,3 +1,1 @@
-# Tuesday
-
-## First assignment
+**Tuesday - first assignment**
