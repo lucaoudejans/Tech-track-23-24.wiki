@@ -31,7 +31,7 @@ function convertArrayStringsToNumbers() {
 
 	console.log(numberArray)
 }
-
+```
 
 ### **second assignment**
 ```javascript
