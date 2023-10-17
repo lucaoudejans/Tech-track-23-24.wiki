@@ -1,6 +1,6 @@
 **Tuesday - first assignment**
 
-<const data = [
+{code}const data = [
 	1,
 	2,
 	"3",
@@ -9,4 +9,4 @@
 ]
 
 function convertArrayStringsToNumbers() {
-}>
+}{code}
