@@ -1,6 +1,7 @@
 **Tuesday - first assignment**
 
-``` const data = [
+``` 
+const data = [
 	1,
 	2,
 	"3",
