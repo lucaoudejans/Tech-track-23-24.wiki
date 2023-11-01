@@ -1,4 +1,4 @@
-## **Tuesday: first assignment**
+## Tuesday: first assignment 👩🏼‍💻
 
 ```javascript 
 /*  The following array contains multiple data types.
