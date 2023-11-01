@@ -1,4 +1,6 @@
-Github link: https://codepen.io/lucaoudejans/pen/LYqPOME
+Todays lesson was dedicated to SVG (Scalable Vector Graphs). It was a helpful lesson, because I will definitely need it in the future. 
+After the explanation we started working on it ourselves. I got a random emoji and tried to make it a duplicate (or something that comes near to the original). Overall, it was a good lesson.
+Codepen link: https://codepen.io/lucaoudejans/pen/LYqPOME
 
 used links:
 * https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial/Gradients
