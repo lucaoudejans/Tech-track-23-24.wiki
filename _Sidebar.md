@@ -1,7 +1,7 @@
 # 📝 Table of contents
 
 ## 🔑 How to use
-* [🛫 Installing]()
+* [🛫 Using my project](https://github.com/lucaoudejans/Tech-track-23-24/wiki/Cloning-my-project)
 
 ## 👋 Introduction
 * [🏁 Week 1 - Tuesday assignment](https://github.com/lucaoudejans/Tech-track-23-24/wiki/Assignments)
