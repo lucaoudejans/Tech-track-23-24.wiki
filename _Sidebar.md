@@ -6,7 +6,7 @@
 ## 👋 Introduction
 * [🏁 Week 1 - Tuesday assignment](https://github.com/lucaoudejans/Tech-track-23-24/wiki/Week-1--%E2%80%90-Tuesday)
 * [👷 Week 1 - Thursday assignment](https://github.com/lucaoudejans/Tech-track-23-24/wiki/Week-1--%E2%80%90-Tuesday)
-* [🙁 Week 1 - Using SVG](https://github.com/lucaoudejans/Tech-track-23-24/wiki/Friday)
+* [🙁 Week 1 - Using SVG](https://github.com/lucaoudejans/Tech-track-23-24/wiki/Week-1-%E2%80%90-Friday)
 
 ## 🚧 Architecture
 * [🖼️ Setting up a boilerplate - Danny](https://github.com/lucaoudejans/Tech-track-23-24/wiki/Week-2-%E2%80%90-Monday)
