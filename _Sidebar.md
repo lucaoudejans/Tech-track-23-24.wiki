@@ -26,3 +26,5 @@
 ## 🧮 Advanced
 * [🔭 Workshop working with geospatial data]()
 * [⏱️ Working with temporal data]()
+
+## 🔟 Assessment
