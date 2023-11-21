@@ -1,5 +1,5 @@
-# 👾 Installation
-In order to try and use my feature locally, you can clone my repository by these steps:
+## 👾 Installation
+In order to see my datavisualization locally, you can clone my repository by these steps:
 
 ## Install Git
 Make sure [Git](https://github.com/git-guides/install-git) is working on your computer
