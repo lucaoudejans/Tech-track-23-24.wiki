@@ -1,196 +1,83 @@
-## Tuesday: first assignment 👩🏼‍💻
+## Thursday: assignment 👩🏼‍💻
 
 ```javascript 
-/*  The following array contains multiple data types.
-	Normalize them by converting them all to numbers using a function
-	and log the result in the console */
-
 const data = [
-	1,
-	2,
-	"3",
-	"4",
-	5
+	{
+		id: 1,
+		name: 'Robert',
+		kaas: true,
+	},
+	{
+		id: 2,
+		name: 'Vincent',
+		kaas: false,
+	},
+	{
+		id: 3,
+		name: 'Laura',
+		kaas: true,
+	},
 ]
 
-function convertArrayStringsToNumbers() {
-	/* Your code here should convert the data array to an array containing only numbers and no strings and log the code to the console. */
+function generateTable() {
+	/* Always define variables at the top of your scope! */
+
+	let table = document.querySelector('table'); // Grab the entire table
+	let theading = document.querySelector('thead tr'); // Grab the row in the thead
+	let tbody = document.querySelector('tbody') // Grab the body
+	/* We start by taking the property _keys_ instead of the values, we can do this 
+		when we are sure the array has normalized data, so all objects are identical in structure
+	*/
+
+	/* This looks like magic, but when we dissect it, it's actually quite simple,
+		We call on the Object.keys() method with as parameter, the first object in our data array.
+		Next, we loop over this using forEach, which yields the 'key' parameter (we can name this whatever
+		we want, but key is the most descriptive). Now we have a loop over all object property names / keys!
+	*/
+
+	Object.keys(data[0]).forEach(key => {
+
+		/* We have three operations, let's go over them in detail:
+			First, we generate a new HTML element, a <th> or table heading. For every entry in the forEach loop
+			After that, we insert the name of the key with .textContent, so the <th> has some actual content
+			Finally, we append the <th> to the heading, appendChild() will automatically append it to the bottom
+		*/
+
+		let newElement = document.createElement('th');
+		newElement.textContent = key;
+		theading.appendChild(newElement);
+	})
+
+	/* This gives us the headings for our table, great! Now for the content...
+		As you can see, I name the parameter "obj", short for Object, this time,
+		this is because every individual item in the loop now is an object, not the key of an object
+	*/
+
+	data.forEach(obj => {
+
+		/* First, for every object in the array, we need a new <tr> or table row, let's make it. */
+
+		let tr = document.createElement('tr');
+		tbody.appendChild(tr);
+
+		/* The next part is what we call a for...in loop, fed by Object.entries(), you can read more about
+			this here https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/entries
+		*/
+
+		for (const [key, value] of Object.entries(obj)) {
+			/* If you were to console.log() key and value here, you could see the actual data being
+				presented here, we're not going to do so, and rather immediately show it in the HTML
+			*/
+
+			let td = document.createElement('td');
+			td.textContent = value; // Use the value, not the property / key!
+			tr.appendChild(td) // And append it to the row we just made.
+
+		}
+
+	})
+
 }
 
-/* Solution: */
-const data = [
-	1,
-	2,
-	"3",
-	"4",
-	5
-]
-
-function convertArrayStringsToNumbers() {
-	let numberArray = data.map(Number)
-
-	console.log(numberArray)
-}
-```
-
-### **Tuesday: second assignment**
-```javascript
-/*  The following array contains strings with randomized capitals.
-	You're tasked with converting all strings to lowercase with a
-	first letter capitalized */
-
-const data = [
-	"robert",
-	"vincent",
-	"lAuRa",
-	"Cas",
-	"wIMER",
-	"rOOs"
-];
-
-/* This should the result be:
-
-	const data = [
-		"Robert",
-		"Vincent",
-		"Laura",
-		"Cas",
-		"Wimer",
-		"Roos"
-	];
-
-*/
-
-
-function convertArrayStringsToCapitalized() {
-	/* Write your functionality here and log the result */
-}
-
-
-/* Solution */
-
-const data = [
-	"robert",
-	"vincent",
-	"lAuRa",
-	"Cas",
-	"wIMER",
-	"rOOs"
-];
-
-function convertArrayStringsToCapitalized() {
-	const newArray = data.map(string => string.charAt(0).toUpperCase() + string.slice(1).toLowerCase());
-
-	console.log(newArray)
-}
-```
-
-### **Tuesday: third assignment**
-```javascript
-/*  This array of objects contains some weird data, and some useless points,
-	You're tasked in transforming and normalizing this data to the second
-	example */
-
-const data = [
-	{
-		name: "robert",
-		age: "29",
-		residence: "amsterdam",
-		work: {
-			title: "Lecturer",
-			employer: "Hogeschool van Amsterdam"
-		}
-	},
-	{
-		name: "berend",
-		age: "32",
-		residence: "rotterdam",
-		work: {
-			title: "Front-end Developer",
-			employer: "DEPT"
-		}
-	},
-	{
-		name: "ubaida",
-		age: "26",
-		residence: "Amersfoort",
-		work: {
-			title: "Project Manager",
-			employer: "Clarify"
-		}
-	}
-];
-
-
-/* Filter by age, normalize capitals in names, convert ages to numbers, remove work.
-
-	const data = [
-		{
-			name: "Robert",
-			age: 29,
-			residence: "Amsterdam",
-		},
-		{
-			name: "Berend",
-			age: 32,
-			residence: "Rotterdam",
-		}
-	];
-
-*/
-
-function transformArrOfObj() {
-	/* Write your functionality here and log the result */
-}
-
-/* Solution */
-
-const data = [
-	{
-		name: "robert",
-		age: "29",
-		residence: "amsterdam",
-		work: {
-			title: "Lecturer",
-			employer: "Hogeschool van Amsterdam"
-		}
-	},
-	{
-		name: "berend",
-		age: "32",
-		residence: "rotterdam",
-		work: {
-			title: "Front-end Developer",
-			employer: "DEPT"
-		}
-	},
-	{
-		name: "ubaida",
-		age: "26",
-		residence: "Amersfoort",
-		work: {
-			title: "Project Manager",
-			employer: "Clarify"
-		}
-	}
-];
-
-function transformArrOfObj(data) {
-  return data
-    /* when age is not a number you can filter out that whole object
-    .filter(item => !isNaN(Number(item.age)))
-    */
-
-    .map(obj => ({
-      name: obj.name.charAt(0).toUpperCase() + obj.name.slice(1).toLowerCase(),
-      age: Number(obj.age),
-      residence: obj.residence
-    }));
-}
-
-const transformedData = transformArrOfObj(data); // Call the function and capture the result.
-
-console.log(transformedData); // Log the transformed data.
-
-/* or console.log(transformArrOfObj(data)); */
+generateTable();
 ```
