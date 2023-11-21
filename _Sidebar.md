@@ -11,7 +11,7 @@
 ## 🚧 Architecture
 * [🖼️ Setting up a boilerplate - Danny](https://github.com/lucaoudejans/Tech-track-23-24/wiki/Week-2-%E2%80%90-Monday)
 * [🧐 Week 2 - Looking for possible datasets assignment](https://github.com/lucaoudejans/Tech-track-23-24/wiki/Week-2-%E2%80%90-Research-datasets)
-* [🪄 Week 2 - Chosen and visualizing dataset assignment](https://github.com/lucaoudejans/Tech-track-23-24/wiki/Harry-potter-datasets)
+* [🪄 Week 2 - Chosen and visualizing dataset assignment](https://github.com/lucaoudejans/Tech-track-23-24/wiki/Week-2-%E2%80%90-Harry-potter-datasets)
 
 ## 🖍️ Visualizations
 * [🤯 Week 3 - Tuesday](https://github.com/lucaoudejans/Tech-track-23-24/wiki/Research-D3)
