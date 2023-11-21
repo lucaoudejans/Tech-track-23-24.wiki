@@ -14,9 +14,9 @@
 * [🪄 Week 2 - Chosen and visualizing dataset assignment](https://github.com/lucaoudejans/Tech-track-23-24/wiki/Harry-potter-datasets)
 
 ## 🖍️ Visualizations
-* [👨‍🎨 Robbert]()
 * [🤯 Week 3 - Tuesday](https://github.com/lucaoudejans/Tech-track-23-24/wiki/Research-D3)
 * [🕹️ Week 3 - Thursday](https://github.com/lucaoudejans/Tech-track-23-24/wiki/Implementing-data-in-D3)
+* [👨‍🎨 Week 3 - Guest speaker Robbert]()
 
 ## 🧚‍♀️ Storytelling
 * [⚙️ Async - Danny]()
