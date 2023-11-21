@@ -4,8 +4,8 @@
 * [🛫 Using my project](https://github.com/lucaoudejans/Tech-track-23-24/wiki/Cloning-my-project)
 
 ## 👋 Introduction
-* [🏁 Week 1 - Tuesday assignment](https://github.com/lucaoudejans/Tech-track-23-24/wiki/Assignments)
-* [👷 Week 1 - Thursday assignment](https://github.com/lucaoudejans/Tech-track-23-24/wiki/Assignments)
+* [🏁 Week 1 - Tuesday assignment](https://github.com/lucaoudejans/Tech-track-23-24/wiki/Week-1--%E2%80%90-Tuesday)
+* [👷 Week 1 - Thursday assignment](https://github.com/lucaoudejans/Tech-track-23-24/wiki/Week-1--%E2%80%90-Tuesday)
 * [🙁 Week 1 - Using SVG](https://github.com/lucaoudejans/Tech-track-23-24/wiki/Friday)
 
 ## 🚧 Architecture
