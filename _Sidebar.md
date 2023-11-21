@@ -9,7 +9,7 @@
 * [🙁 Week 1 - Using SVG](https://github.com/lucaoudejans/Tech-track-23-24/wiki/Friday)
 
 ## 🚧 Architecture
-* [🖼️ Setting up a boilerplate - Danny]()
+* [🖼️ Setting up a boilerplate - Danny](https://github.com/lucaoudejans/Tech-track-23-24/wiki/Week-2-%E2%80%90-Monday)
 * [🧐 Week 2 - Looking for possible datasets assignment](https://github.com/lucaoudejans/Tech-track-23-24/wiki/Research-datasets)
 * [🪄 Week 2 - Chosen and visualizing dataset assignment](https://github.com/lucaoudejans/Tech-track-23-24/wiki/Harry-potter-datasets)
 
