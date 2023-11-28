@@ -1,4 +1,4 @@
-# Tuesday assignments 🧐
+## Tuesday assignments 🧐
 
 Today I did research for public datasets. At the same time I was thinking about possible subjects for my own visualisation.
 
