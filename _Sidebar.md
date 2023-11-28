@@ -16,7 +16,7 @@
 ## 🖍️ Visualizations
 * [🤯 Week 3 - Tuesday](https://github.com/lucaoudejans/Tech-track-23-24/wiki/Week-3-%E2%80%90-Research-D3)
 * [🕹️ Week 3 - Thursday](https://github.com/lucaoudejans/Tech-track-23-24/wiki/Implementing-data-in-D3)
-* [👨‍🎨 Week 3 - Guest speaker Robbert]()
+* [👨‍🎨 Week 3 - Guest speaker Robbert](https://github.com/lucaoudejans/Tech-track-23-24/wiki/Week-3-%E2%80%90-Guestspeaker)
 
 ## 🧚‍♀️ Storytelling
 * [⚙️ Async - Danny]()
