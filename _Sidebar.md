@@ -21,7 +21,7 @@
 ## 🧚‍♀️ Storytelling
 * [⚙️ Async - Danny](https://github.com/lucaoudejans/Tech-track-23-24/wiki/Week-4-%E2%80%90-Guestspeaker)
 * [⏳ Week 4 - Technical design choices assignment](https://github.com/lucaoudejans/Tech-track-23-24/wiki/Week-4-%E2%80%90-design-choices)
-* [📥 Week 4 - Guest speaker Rijkswaterstaat]()
+* [📥 Week 4 - Guest speaker Rijkswaterstaat](https://github.com/lucaoudejans/Tech-track-23-24/wiki/Week-4-%E2%80%90-Guestspeaker-2)
 
 ## 🧮 Advanced
 * [🔭 Workshop working with geospatial data]()
