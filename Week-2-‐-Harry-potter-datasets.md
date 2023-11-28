@@ -1,4 +1,4 @@
-# Thursday assignments 🪄
+## Thursday assignments 🪄
 
 Past tuesday I researched public datasets. I already found a dataset for harry potter spells but I wanted to have a dataset with more info so I can visualize more data in my project. I went back to searching online and found a great, big dataset of harry potter characters with loads of information:
 * [Big dataset of Harry Potter characters](https://www.postman.com/postman/workspace/fun-apis-only/documentation/24435735-072c3bc1-b7ad-4847-aed3-c46159693e0c) 
