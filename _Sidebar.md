@@ -19,7 +19,7 @@
 * [👨‍🎨 Week 3 - Guest speaker Robert](https://github.com/lucaoudejans/Tech-track-23-24/wiki/Week-3-%E2%80%90-Guestspeaker)
 
 ## 🧚‍♀️ Storytelling
-* [⚙️ Async - Danny]()
+* [⚙️ Async - Danny](https://github.com/lucaoudejans/Tech-track-23-24/wiki/Week-4-%E2%80%90-Guestspeaker)
 * [⏳ Week 4 - Technical design choices assignment]()
 * [📥 Week 4 - Guest speaker]()
 
