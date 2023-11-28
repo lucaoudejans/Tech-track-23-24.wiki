@@ -24,7 +24,7 @@
 * [📥 Week 4 - Guest speaker Rijkswaterstaat](https://github.com/lucaoudejans/Tech-track-23-24/wiki/Week-4-%E2%80%90-Guestspeaker-2)
 
 ## 🧮 Advanced
-* [🔭 Workshop working with geospatial data]()
+* [🔭 Workshop working with geospatial data](https://github.com/lucaoudejans/Tech-track-23-24/wiki/Week-5-%E2%80%90-Working-with-geospatial-data)
 * [⏱️ Working with temporal data]()
 
 ## 🔟 Assessment
