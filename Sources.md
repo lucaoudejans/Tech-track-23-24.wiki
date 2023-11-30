@@ -15,4 +15,5 @@ In order to make my assignment I have used many sources. First of all, I want to
 * [Routing research](https://kit.svelte.dev/docs/routing)
 * [D3 research](https://www.freecodecamp.org/news/d3js-tutorial-data-visualization-for-beginners/)
 * [D3](https://www.d3indepth.com/chords/)
+* [D3](https://d3-graph-gallery.com/)
 * [SVG with D3](https://observablehq.com/@nyuvis/d3-introduction)
