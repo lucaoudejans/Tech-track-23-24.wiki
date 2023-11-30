@@ -26,8 +26,8 @@
 ## 🧮 Advanced
 * [🔭 Workshop working with geospatial data](https://github.com/lucaoudejans/Tech-track-23-24/wiki/Week-5-%E2%80%90-Working-with-geospatial-data)
 * [⏱️ Working with temporal data](https://github.com/lucaoudejans/Tech-track-23-24/wiki/Week-5--%E2%80%90-Working-with-temporal-data)
-* [🤠 Review tech track](https://github.com/lucaoudejans/Tech-track-23-24/wiki/End-review-tech-track)
 
 ## 🔟 Assessment
-* [🫧 Deployment]()
+* [🫧 Deployment](https://github.com/lucaoudejans/Tech-track-23-24/wiki/Deployment)
 * [🦕 Sources](https://github.com/lucaoudejans/Tech-track-23-24/wiki/Sources)
+* [🤠 Review tech track](https://github.com/lucaoudejans/Tech-track-23-24/wiki/End-review-tech-track)
